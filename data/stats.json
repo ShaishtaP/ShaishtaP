@@ -1,29 +1,29 @@
 {
   "user": "ShaishtaP",
-  "fetchedAt": "2026-11-28T18:37:35.146Z",
-  "publicRepos": 16,
+  "fetchedAt": "2026-11-29T15:40:09.132Z",
+  "publicRepos": 17,
   "stars": 5,
   "pullRequests": 1,
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 54.2
+      "percent": 53
     },
     {
       "name": "TypeScript",
-      "percent": 33.8
+      "percent": 32.8
     },
     {
       "name": "CSS",
-      "percent": 5.5
+      "percent": 6.3
     },
     {
       "name": "HTML",
-      "percent": 3.6
+      "percent": 5
     },
     {
       "name": "Python",
-      "percent": 1.6
+      "percent": 1.5
     },
     {
       "name": "PLpgSQL",
