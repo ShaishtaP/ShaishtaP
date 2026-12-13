@@ -1,10 +1,10 @@
 {
   "user": "ShaishtaP",
-  "fetchedAt": "2026-12-12T22:24:13.825Z",
+  "fetchedAt": "2026-12-13T21:52:12.286Z",
   "stats": {
-    "total": 207,
-    "activeDays": 53,
-    "currentStreak": 10,
+    "total": 208,
+    "activeDays": 54,
+    "currentStreak": 11,
     "longestStreak": 37,
     "bestDay": {
       "date": "2026-11-16",
@@ -25,44 +25,9 @@
     "2026-09": 0,
     "2026-10": 54,
     "2026-11": 138,
-    "2026-12": 10
+    "2026-12": 11
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1880,6 +1845,11 @@
     },
     {
       "date": "2026-12-12",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
       "level": 0,
       "count": 0
     }
