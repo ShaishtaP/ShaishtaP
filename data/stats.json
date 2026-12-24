@@ -1,40 +1,40 @@
 {
   "user": "ShaishtaP",
-  "fetchedAt": "2026-12-23T13:58:34.593Z",
-  "publicRepos": 17,
+  "fetchedAt": "2026-12-24T14:01:46.161Z",
+  "publicRepos": 18,
   "stars": 5,
   "pullRequests": 1,
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 53
+      "percent": 51.4
     },
     {
       "name": "TypeScript",
-      "percent": 32.8
-    },
-    {
-      "name": "CSS",
-      "percent": 6.3
-    },
-    {
-      "name": "HTML",
-      "percent": 5
+      "percent": 28.1
     },
     {
       "name": "Python",
-      "percent": 1.5
+      "percent": 8.8
+    },
+    {
+      "name": "CSS",
+      "percent": 6.1
+    },
+    {
+      "name": "HTML",
+      "percent": 4.3
     },
     {
       "name": "PLpgSQL",
-      "percent": 0.6
-    },
-    {
-      "name": "HCL",
-      "percent": 0.3
+      "percent": 0.5
     },
     {
       "name": "Dockerfile",
+      "percent": 0.3
+    },
+    {
+      "name": "HCL",
       "percent": 0.3
     },
     {
