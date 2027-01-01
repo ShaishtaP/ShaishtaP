@@ -1,10 +1,10 @@
 {
   "user": "ShaishtaP",
-  "fetchedAt": "2026-12-31T14:41:13.720Z",
+  "fetchedAt": "2027-01-01T15:05:53.672Z",
   "stats": {
-    "total": 279,
-    "activeDays": 71,
-    "currentStreak": 16,
+    "total": 280,
+    "activeDays": 72,
+    "currentStreak": 17,
     "longestStreak": 37,
     "bestDay": {
       "date": "2026-11-16",
@@ -25,7 +25,8 @@
     "2026-09": 0,
     "2026-10": 54,
     "2026-11": 171,
-    "2026-12": 49
+    "2026-12": 50,
+    "2027-01": 0
   },
   "days": [
     {
@@ -1870,6 +1871,11 @@
     },
     {
       "date": "2026-12-31",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "level": 0,
       "count": 0
     }
